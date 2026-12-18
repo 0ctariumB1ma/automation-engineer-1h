@@ -1,5 +1,6 @@
 Day 1
-Did: Creating repo and files in Github
-Broke: ...
-Learned: Seven pillar that cover both Marketing Automation and Marketing Engineering role
-Tomorrow: HubSpot Academy, Digital Marketing course
+
+- Did: Created the repo and files in GitHub
+- Broke: Nothing
+- Learned: Seven pillars cover both marketing automation and marketing engineering
+- Tomorrow: HubSpot Academy, Digital Marketing course
